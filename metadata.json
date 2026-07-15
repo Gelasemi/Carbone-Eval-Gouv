@@ -1,0 +1,6 @@
+{
+  "name": "CarbonEval National",
+  "description": "Plateforme d'évaluation, de calcul de séquestration de carbone forestier (Chave et al. 2014) et de pilotage stratégique de l'empreinte carbone pour les gouvernements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
